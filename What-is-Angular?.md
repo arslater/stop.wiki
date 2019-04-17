@@ -7,9 +7,13 @@ But what file does what thing? Before the breakdown of each item, it's important
 
 Basically speaking, Angular is constructed in a very modular way. To generate a new **component** a new **NgModule** is created that contains all of the specific information related to that instance. 
 
+An Angular app always has 1 root module (this is what is generated when you create a new Angular app). This root module is what enables bootstrapping. 
 
-### app.component.css ###
-
+#### app.component.css ####
+* This is the root module (we can tell because it is prefaced with **app**)
+* In general, component 
+#### app.component.html ####
+* The html page that your app starts on
 
 ## Resources ##
  Architecture: https://angular.io/guide/architecture
