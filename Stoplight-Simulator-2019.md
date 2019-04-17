@@ -10,5 +10,5 @@ I sought to get more experience with web development, so I created a webapp with
 ## Result Analysis ##
 ## User Guide ##
 ## References ##
-Using Angular JS animations: https://docs.angularjs.org/tutorial/step_14
+Using this tutorial on Angular animations: https://medium.com/codingthesmartway-com-blog/angular-6-animations-from-scratch-76e110cba5fb
 ## Conclusion ##
