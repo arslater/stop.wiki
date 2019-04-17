@@ -1,4 +1,4 @@
-[Introduction](Introduction)
+[Introduction](#Introduction)
 Methodology/Implementation
 Testing/Samples
 Result Analysis
