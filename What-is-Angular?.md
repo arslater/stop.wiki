@@ -17,3 +17,4 @@ An Angular app always has 1 root module (this is what is generated when you crea
 
 ## Resources ##
  Architecture: https://angular.io/guide/architecture
+Angular tutorial that I followed: https://mdbootstrap.com/education/angular/getting-started/
