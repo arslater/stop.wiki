@@ -11,4 +11,6 @@ I sought to get more experience with web development, so I created a webapp with
 ## User Guide ##
 ## References ##
 Using this tutorial on Angular animations: https://medium.com/codingthesmartway-com-blog/angular-6-animations-from-scratch-76e110cba5fb
+More information on Angular transitions https://angular.io/guide/animations
+
 ## Conclusion ##
