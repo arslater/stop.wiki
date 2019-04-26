@@ -15,6 +15,12 @@ An Angular app always has 1 root module (this is what is generated when you crea
 #### app.component.html ####
 * The html page that your app starts on
 
+### To "Run" Your Webapp ###
+The command to run your webapp is **ng serve -o** where the ''-o'' just means to show the output of the command. To just run it in the background, you can omit the -o.
+
+#### Wait, I got a whole bunch of red when I tried to run this. What happened? ####
+Try running **npm install** to make sure that you've installed all the needed modules for your project. Then try running the **ng serve -o** command. 
+
 ## Resources ##
 [Architecture](https://angular.io/guide/architecture) <br>
 [Angular tutorial that I followed](https://mdbootstrap.com/education/angular/getting-started/)
