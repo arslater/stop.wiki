@@ -9,6 +9,9 @@ Basically speaking, Angular is constructed in a very modular way. To generate a 
 
 An Angular app always has 1 root module (this is what is generated when you create a new Angular app). This root module is what enables bootstrapping. 
 
+#### node_modules/ ####
+* Contains all of the libraries for building
+
 #### app.component.css ####
 * This is the root module (we can tell because it is prefaced with **app**)
 * In general, component 
@@ -17,9 +20,8 @@ An Angular app always has 1 root module (this is what is generated when you crea
 
 ### To "Run" Your Webapp ###
 The command to run your webapp is **ng serve -o** where the ''-o'' just means to show the output of the command. To just run it in the background, you can omit the -o.
+* Getting a whole bunch of "red" and error messages? Try running **npm install** to make sure that you've installed all the needed modules for your project. Then try running the **ng serve -o** command. 
 
-#### Wait, I got a whole bunch of red when I tried to run this. What happened? ####
-Try running **npm install** to make sure that you've installed all the needed modules for your project. Then try running the **ng serve -o** command. 
 
 ## Resources ##
 [Architecture](https://angular.io/guide/architecture) <br>
