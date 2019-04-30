@@ -10,13 +10,24 @@ Basically speaking, Angular is constructed in a very modular way. To generate a 
 An Angular app always has 1 root module (this is what is generated when you create a new Angular app). This root module is what enables bootstrapping. 
 
 #### node_modules/ ####
-* Contains all of the libraries for building
-
-#### app.component.css ####
+* Contains all of the libraries for building Angular
+#### src/ ####
+* This is where the source code of the webapp is. Really everything that you do as far as "coding" is done within this folder.
+#### src/assets/ ####
+* This is where you put images, etc, that are relevant to the project. 
+#### src/app/ ####
+* This contains all of the source code related to the webapp. It is already populated with the following files after creating the project (INSERT COMMAND FOR THAT HERE!!)
+#### app.component.scss ####
 * This is the root module (we can tell because it is prefaced with **app**)
-* In general, component 
+* This contains the CSS styles for the component
 #### app.component.html ####
-* The html page that your app starts on
+* The html page that your app starts on.
+* This starts as a "template" of the component
+#### app.component.spec.ts ####
+* Conventionally, this contains the tests of the component
+#### app.component.ts ####
+* This is written in **typescript**
+* Contains the logic of the module
 
 ### To "Run" Your Webapp ###
 The command to run your webapp is **ng serve -o** where the ''-o'' just means to show the output of the command. To just run it in the background, you can omit the -o.
