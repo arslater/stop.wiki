@@ -15,6 +15,13 @@ An Angular app always has 1 root module (this is what is generated when you crea
 * This is where the source code of the webapp is. Really everything that you do as far as "coding" is done within this folder.
 #### src/assets/ ####
 * This is where you put images, etc, that are relevant to the project. 
+
+#### src/styles.scss ####
+* Contains the global css styles for the whole app.
+
+#### angular.json ####
+* Contains the configuration of the app.
+
 #### src/app/ ####
 * This contains all of the source code related to the webapp. It is already populated with the following files after creating the project (INSERT COMMAND FOR THAT HERE!!)
 #### src/app/app.component.scss ####
@@ -30,11 +37,18 @@ An Angular app always has 1 root module (this is what is generated when you crea
 * Contains the logic of the module
 #### src/app/index.html ####
 * The main file of the app
-* Contains the ''<app-root></app-root>'' tags which render the app. 
+* Contains the <code html>\<app-root>\</app-root></code> tags which generate the app. 
 
 ### To "Run" Your Webapp ###
 The command to run your webapp is **ng serve -o** where the ''-o'' just means to show the output of the command. To just run it in the background, you can omit the -o.
 * Getting a whole bunch of "red" and error messages? Try running **npm install** to make sure that you've installed all the needed modules for your project. Then try running the **ng serve -o** command. 
+
+## What are all these things? ##
+### Component? ###
+
+#### What it is ####
+* Think of as small pieces of something that are independent of eachother; ie) they can operate without eachother.
+* The first [tutorial](https://mdbootstrap.com/education/angular/getting-started-2-components/) gives a really good example of how components interact with eachother. 
 
 
 ## Resources ##
