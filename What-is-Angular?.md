@@ -17,15 +17,15 @@ An Angular app always has 1 root module (this is what is generated when you crea
 * This is where you put images, etc, that are relevant to the project. 
 #### src/app/ ####
 * This contains all of the source code related to the webapp. It is already populated with the following files after creating the project (INSERT COMMAND FOR THAT HERE!!)
-#### app.component.scss ####
+#### src/app/app.component.scss ####
 * This is the root module (we can tell because it is prefaced with **app**)
 * This contains the CSS styles for the component
-#### app.component.html ####
+#### src/app/app.component.html ####
 * The html page that your app starts on.
 * This starts as a "template" of the component
-#### app.component.spec.ts ####
+#### src/app/app.component.spec.ts ####
 * Conventionally, this contains the tests of the component
-#### app.component.ts ####
+#### src/app/app.component.ts ####
 * This is written in **typescript**
 * Contains the logic of the module
 
