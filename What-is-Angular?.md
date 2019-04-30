@@ -56,6 +56,8 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 ### What it has ###
 * Each component has it's own folder which contains...
 * * Component Logic [**NAME-OF-COMPONENT.ts**]
+* * *Consists of a few parts:
+1. sdfsfg
 * * Component Template [**NAME-OF-COMPONENT.html**]
 * * Component Styles [**NAME-OF-COMPONENT.scss**]
 * * Component Tests [**NAME-OF-COMPONENT.spec.ts**]
@@ -63,6 +65,7 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 
 ### How do I create It? ###
 * The command to create a component is <code ng>ng generate NAME-OF-COMPONENT </code>
+* This creates/generates a component(with it's own folder!) with all of the files specified in the "What it Has" section, above.
 
 ## Resources ##
 [Architecture](https://angular.io/guide/architecture) <br>
