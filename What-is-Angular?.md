@@ -24,6 +24,7 @@ An Angular app always has 1 root module (this is what is generated when you crea
 
 #### src/app/ ####
 * This contains all of the source code related to the webapp. It is already populated with the following files after creating the project (INSERT COMMAND FOR THAT HERE!!)
+* All of the files that are prefaced with a **app.** are WEBAPP components 
 #### src/app/app.component.scss ####
 * This is the root module (we can tell because it is prefaced with **app**)
 * This contains the CSS styles for the component
@@ -48,8 +49,20 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 
 #### What it is ####
 * Think of as small pieces of something that are independent of eachother; ie) they can operate without eachother.
-* The first [tutorial](https://mdbootstrap.com/education/angular/getting-started-2-components/) gives a really good example of how components interact with eachother. 
+* The first [tutorial](https://mdbootstrap.com/education/angular/getting-started-2-components/) gives a really good example of how components interact with each other. 
+* There can be a main component that has "child" components that inherit properties from it. 
+* It's important to make generic components, so that they can be used in several places in the app.
 
+### What it has ###
+* Each component has it's own folder which contains...
+* * Component Logic [**.ts**]
+* * Component Template [**.html**]
+* * Component Styles [**.scss**]
+* * Component Tests [**.spec.ts**]
+* And note, each of these files are prefaced with the name of the component.
+
+### How do I create It? ###
+* The command to create a component is <code>ng generate [NAME OF COMPONENT] 
 
 ## Resources ##
 [Architecture](https://angular.io/guide/architecture) <br>
