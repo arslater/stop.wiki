@@ -28,6 +28,9 @@ An Angular app always has 1 root module (this is what is generated when you crea
 #### src/app/app.component.ts ####
 * This is written in **typescript**
 * Contains the logic of the module
+#### src/app/index.html ####
+* The main file of the app
+* Contains the ''<app-root></app-root>'' tags which render the app. 
 
 ### To "Run" Your Webapp ###
 The command to run your webapp is **ng serve -o** where the ''-o'' just means to show the output of the command. To just run it in the background, you can omit the -o.
