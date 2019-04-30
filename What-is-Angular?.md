@@ -55,12 +55,12 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 
 ### What it has ###
 * Each component has it's own folder which contains...
-* * Component Logic [**NAME-OF-COMPONENT.ts**]
-* * *Consists of a few parts:
-1. sdfsfg
-* * Component Template [**NAME-OF-COMPONENT.html**]
-* * Component Styles [**NAME-OF-COMPONENT.scss**]
-* * Component Tests [**NAME-OF-COMPONENT.spec.ts**]
+  * Component Logic [**NAME-OF-COMPONENT.ts**]
+   *Consists of a few parts:
+   1. sdfsfg
+  * Component Template [**NAME-OF-COMPONENT.html**]
+  * Component Styles [**NAME-OF-COMPONENT.scss**]
+  * Component Tests [**NAME-OF-COMPONENT.spec.ts**]
 * And note, each of these files are prefaced with the name of the component -- not literally "NAME-OF-COMPONENT".
 
 ### How do I create It? ###
