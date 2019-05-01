@@ -20,4 +20,5 @@ Additional information can be found on the [official bootstrap site](https://get
 Bootstrap helps with structuring the app and handles things likes positioning on pages.
 There is a feature called the Bootstrap Grid that handles a lot of the restructuring and sizing of the page. A good visualization can be found [here](https://mdbootstrap.com/education/angular/agenda-app-2-bootstrap/). Which is from the tutorial that I followed. 
 
-## Passing data using <code html> \<ng-content\> </code>
+## Passing data using <code ts> \<ng-content\> </code>
+Throw a <code html> \<ng-content\>\</ng-content\> </code> in your component's html file to have it be able to share information that is in the ``app.component.html`` file. 
