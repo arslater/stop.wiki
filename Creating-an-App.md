@@ -18,4 +18,4 @@ And these lines somewhere in your <code html> \<body\> </code> section.
 Additional information can be found on the [official bootstrap site](https://getbootstrap.com/docs/4.3/getting-started/introduction/).
 
 Bootstrap helps with structuring the app and handles things likes positioning on pages.
-There is a feature called the Bootstrap Grid that handles a lot of the restructuring and sizing of the page. A good visualization can be found [here] (https://mdbootstrap.com/education/angular/agenda-app-2-bootstrap/). Which is from the tutorial that I followed. 
+There is a feature called the Bootstrap Grid that handles a lot of the restructuring and sizing of the page. A good visualization can be found [here](https://mdbootstrap.com/education/angular/agenda-app-2-bootstrap/). Which is from the tutorial that I followed. 
