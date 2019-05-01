@@ -63,7 +63,7 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 * And note, each of these files are prefaced with the name of the component -- not literally "NAME-OF-COMPONENT".
 * More data about the specifics can be found in the "what does it do?" section below
 ### How do I create It? ###
-* The command to create a component is <code ng>ng generate NAME-OF-COMPONENT </code>
+* The command to create a component is <code ng>ng generate component NAME-OF-COMPONENT </code>
 * This creates/generates a component(with it's own folder!) with all of the files specified in the "What it Has" section, above.
 ### What does it [they] do? ###
 * Each component is comprised of 4 files, each contianing all of the code specific for that component. They are as follows.
