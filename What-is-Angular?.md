@@ -68,11 +68,20 @@ The command to run your webapp is **ng serve -o** where the ''-o'' just means to
 * This creates/generates a component(with it's own folder!) with all of the files specified in the "What it Has" section, above.
 ### What does it [they] do? ###
 * Each component is comprised of 4 files, each contianing all of the code specific for that component. They are as follows.
-* **\*.component.ts***
-* **\*.component.html***
-* **\*.component.scss***
-* **\*.component.spec.ts***
-* **\*.component.module.ts***
+#### *.component.ts ####
+* Consists of 2 parts: Imports and metadata. 
+* At the top of the file you'll see <code ng> import { Component } from '@angular/core';</code> This is importing the ``Component`` from the Angular library; it's REQUIRED to make our Component work. 
+* ``Component`` is a **decorator**, meaning that it provides configuration metadata that determines how the component should be handled at runtime. 
+* If you want to use other components within this component, then this is where you would import them.
+* Metadata: specified by the <code ng> @Component</code> decorator, this allows us to speicify the metadata, containing a few parameters
+    * ``selector``: contains the name of the tag that can be used to create this component.
+    * ``templateUrl``: Contains the REALTIVe URL/path to the html template (``app.component.html`` file)
+    * styleURL: contians the array of CSS styles to be used for styling the component or a path to hte external file (``app.component.scss`` file )
+
+#### *.component.html ####
+#### *.component.scss ####
+#### *.component.spec.ts ####
+#### *.component.module.ts ####
 ## Resources ##
 [Architecture](https://angular.io/guide/architecture) <br>
 [Angular tutorial that I followed](https://mdbootstrap.com/education/angular/getting-started/)
