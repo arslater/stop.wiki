@@ -23,8 +23,11 @@ There is a feature called the Bootstrap Grid that handles a lot of the restructu
 ## Passing data using <code ts> \<ng-content\> </code>
 Throw a <code html> \<ng-content\>\</ng-content\> </code> in your component's html file to have it be able to share information that is in the ``app.component.html`` file. 
 
-For example, if your thing.component.html file looks like
+For example, if your ``thing.component.html`` file looks like
 ```html
 <ng-content></ng-content>
 ```
-You can pass data to it via invoking it in your ``app.component.html`` file. 
+You can pass data to it via invoking it in your ``app.component.html`` file like so:
+```html
+<app-thing>pass data</app-thing)
+```
